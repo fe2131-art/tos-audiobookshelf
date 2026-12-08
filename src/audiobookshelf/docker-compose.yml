@@ -1,0 +1,62 @@
+version: "3.8"
+
+services:
+  __APP_ID__:
+    # Official Audiobookshelf image, latest versioned release
+    # 2.38.0 (Node.js on Alpine; the whole audiobook and
+    # podcast server is one container).
+    image: ghcr.io/advplyr/audiobookshelf:2.38.0
+    container_name: __APP_ID__
+    hostname: audiobookshelf
+    restart: unless-stopped
+    # Upstream's documented user directive (official compose
+    # example): files in the TOS data folder stay owned by
+    # the NAS admin user (same choice as komga and vikunja).
+    user: "1000:1000"
+    volumes:
+      # Official layout: /config holds the embedded SQLite
+      # database, /metadata holds covers, logs and backups,
+      # /audiobooks and /podcasts hold the media. All four
+      # are separate subfolders of the one TOS data folder
+      # (config/, metadata/, audiobooks/, podcasts/), none
+      # contained within another mount, as upstream requires.
+      # Put audiobooks in the audiobooks/ subfolder and
+      # podcasts in podcasts/, then add libraries pointing
+      # at /audiobooks and /podcasts in the web interface.
+      # Back the whole folder up with the rest of the NAS
+      # data.
+      - /Volume1/DockerAppData/__APP_ID__/data/config:/config
+      - /Volume1/DockerAppData/__APP_ID__/data/metadata:/metadata
+      - /Volume1/DockerAppData/__APP_ID__/data/audiobooks:/audiobooks
+      - /Volume1/DockerAppData/__APP_ID__/data/podcasts:/podcasts
+    # Web interface and APIs only (port 80 inside the
+    # container).
+    ports:
+      - "18127:80"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    # No command: override — the image Entrypoint (tini) and
+    # Cmd (node dist-server/index.js) boot the server as-is.
+    # No credentials are packaged and no account is
+    # pre-created: on first use the web interface asks the
+    # first user to initialize the server and create the
+    # root (administrator) account there (embedded SQLite,
+    # so no external database is needed). Until the server
+    # is initialized, anyone who can reach the port could
+    # initialize it first, so do so promptly and keep it on
+    # a trusted LAN; the .lang says so in all 26 languages.
+    healthcheck:
+      # The Alpine image ships busybox wget (verified live);
+      # the probe is a wget GET of the unauthenticated
+      # /healthcheck endpoint, which answers 200 whether or
+      # not the server is initialized.
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:80/healthcheck"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18127
+    protocol: http

@@ -1,0 +1,137 @@
+# ============================================================
+# Multilingual file for the Audiobookshelf TOS 7 Docker application.
+# File name MUST be: audiobookshelf.lang
+# 26 languages per guide 8.5.1. Sections not translated are filled
+# with the English text (allowed by guide 9.2 / 8.5.3).
+# __PUBLISHER__ is replaced by tos_pipeline.py at build time.
+# ============================================================
+
+[zh-cn]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf 是一款为 TerraMaster NAS 打造的开源有声书与播客服务器：在 Web 界面中浏览、收听并同步您的收听进度。基于 Audiobookshelf 官方 Docker 镜像打包（GPL-3.0 许可证），内置 SQLite，单个容器即是完整安装。未预创建任何账户，也没有默认密码：首次使用时在 Web 界面初始化服务器并在那里创建 root 管理员账户。在初始化之前，任何能访问该端口的人都可能先初始化，因此请尽快初始化并仅在可信的局域网中使用。将有声书放入 TOS 数据文件夹的 audiobooks 子文件夹、播客放入 podcasts 子文件夹，并在 Web 界面中添加指向 /audiobooks 和 /podcasts 的资料库。数据保存在 TOS 数据文件夹中，请随 NAS 的其他数据一起备份。"
+
+[zh-hk]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf 是一款為 TerraMaster NAS 打造的開源有聲書與播客伺服器：在 Web 介面中瀏覽、收聽並同步您的收聽進度。基於 Audiobookshelf 官方 Docker 映像打包（GPL-3.0 授權），內置 SQLite，單個容器即是完整安裝。未預先建立任何帳戶，也沒有預設密碼：首次使用時在 Web 介面初始化伺服器並在那裡建立 root 管理員帳戶。在初始化之前，任何能存取該連接埠的人都可能先初始化，因此請盡快初始化並僅在可信的區域網路中使用。將有聲書放入 TOS 資料資料夾的 audiobooks 子資料夾、播客放入 podcasts 子資料夾，並在 Web 介面中新增指向 /audiobooks 和 /podcasts 的資料庫。資料保存在 TOS 資料資料夾中，請隨 NAS 的其他資料一起備份。"
+
+[en-us]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf is an open-source audiobook and podcast server for your TerraMaster NAS: browse, listen and sync your listening progress in the web interface. Packaged from the official Audiobookshelf Docker image (GPL-3.0 license) with embedded SQLite, so a single container is a complete installation. No account is pre-created and there is no default password: on first use, initialize the server in the web interface and create your root (administrator) account there. Until the server is initialized, anyone who can reach the port could initialize it first, so do so promptly and keep it on a trusted LAN. Put audiobooks in the audiobooks subfolder and podcasts in the podcasts subfolder of the TOS data folder, and add libraries pointing at /audiobooks and /podcasts in the web interface. Data is stored in the TOS data folder; back it up with the rest of your NAS data."
+
+[ko-kr]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf는 TerraMaster NAS를 위한 오픈소스 오디오북 및 팟캐스트 서버입니다. 웹 인터페이스에서 탐색하고 듣고 청취 진행 상황을 동기화할 수 있습니다. Audiobookshelf 공식 Docker 이미지(GPL-3.0 라이선스)로 패키징되었으며 SQLite가 내장되어 단일 컨테이너가 완전한 설치입니다. 미리 생성된 계정도 기본 비밀번호도 없습니다. 처음 사용할 때 웹 인터페이스에서 서버를 초기화하고 root(관리자) 계정을 만드세요. 서버가 초기화되기 전에는 포트에 접근할 수 있는 누구나 먼저 초기화할 수 있으므로 신속히 초기화하고 신뢰할 수 있는 LAN에서만 사용하세요. 오디오북은 TOS 데이터 폴더의 audiobooks 하위 폴더에, 팟캐스트는 podcasts 하위 폴더에 넣고 웹 인터페이스에서 /audiobooks와 /podcasts를 가리키는 라이브러리를 추가하세요. 데이터는 TOS 데이터 폴더에 저장되며 NAS의 다른 데이터와 함께 백업하세요."
+
+[ja-jp]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf は TerraMaster NAS 向けのオープンソースのオーディオブック・ポッドキャストサーバーです。Web インターフェースで閲覧・再生し、再生位置を同期できます。Audiobookshelf 公式 Docker イメージ（GPL-3.0 ライセンス）からパッケージ化し、SQLite を内蔵するため、単一コンテナで完全なインストールになります。アカウントは事前作成されておらず、デフォルトパスワードもありません。初回利用時に Web インターフェースでサーバーを初期化し、root（管理者）アカウントを作成してください。初期化前はポートに到達できる誰もが先に初期化できるため、速やかに初期化し、信頼できる LAN 内でのみ使用してください。オーディオブックは TOS データフォルダの audiobooks サブフォルダへ、ポッドキャストは podcasts サブフォルダへ入れ、Web インターフェースで /audiobooks と /podcasts を指すライブラリを追加してください。データは TOS データフォルダに保存されます。NAS の他のデータと一緒にバックアップしてください。"
+
+[de-de]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf ist ein quelloffener Hörbuch- und Podcast-Server für Ihr TerraMaster NAS: Stöbern, hören und synchronisieren Sie Ihren Hörfortschritt in der Weboberfläche. Paketiert aus dem offiziellen Audiobookshelf-Docker-Image (GPL-3.0-Lizenz) mit eingebettetem SQLite, sodass ein einzelner Container eine vollständige Installation ist. Es ist kein Konto vorerstellt und es gibt kein Standardpasswort: Initialisieren Sie den Server bei der ersten Verwendung in der Weboberfläche und erstellen Sie dort Ihr Root- (Administrator-)Konto. Bis der Server initialisiert ist, könnte jeder, der den Port erreichen kann, ihn zuerst initialisieren; tun Sie dies daher umgehend und nutzen Sie ihn nur in einem vertrauenswürdigen LAN. Legen Sie Hörbücher in den Unterordner audiobooks und Podcasts in den Unterordner podcasts des TOS-Datenordners und fügen Sie in der Weboberfläche Bibliotheken hinzu, die auf /audiobooks und /podcasts zeigen. Daten werden im TOS-Datenordner gespeichert; sichern Sie ihn mit den übrigen NAS-Daten."
+
+[fr-fr]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf est un serveur de livres audio et de podcasts open source pour votre NAS TerraMaster : parcourez, écoutez et synchronisez votre progression d'écoute dans l'interface web. Empaqueté à partir de l'image Docker officielle d'Audiobookshelf (licence GPL-3.0) avec SQLite intégré, un seul conteneur constitue une installation complète. Aucun compte n'est pré-créé et il n'y a pas de mot de passe par défaut : lors de la première utilisation, initialisez le serveur dans l'interface web et créez-y votre compte root (administrateur). Tant que le serveur n'est pas initialisé, toute personne pouvant atteindre le port pourrait l'initialiser en premier ; faites-le donc rapidement et gardez-le sur un LAN de confiance. Placez les livres audio dans le sous-dossier audiobooks et les podcasts dans le sous-dossier podcasts du dossier de données TOS, et ajoutez des bibliothèques pointant vers /audiobooks et /podcasts dans l'interface web. Les données sont stockées dans le dossier de données TOS ; sauvegardez-le avec le reste des données du NAS."
+
+[it-it]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf è un server open source di audiolibri e podcast per il tuo NAS TerraMaster: sfoglia, ascolta e sincronizza l'avanzamento di ascolto nell'interfaccia web. Pacchettizzato dall'immagine Docker ufficiale di Audiobookshelf (licenza GPL-3.0) con SQLite incorporato, un singolo container è un'installazione completa. Nessun account è precreato e non c'è una password predefinita: al primo utilizzo, inizializza il server nell'interfaccia web e crea lì il tuo account root (amministratore). Finché il server non è inizializzato, chiunque possa raggiungere la porta potrebbe inizializzarlo per primo, quindi fallo prontamente e tienilo su una LAN fidata. Metti gli audiolibri nella sottocartella audiobooks e i podcast nella sottocartella podcasts della cartella dati TOS e aggiungi librerie che puntano a /audiobooks e /podcasts nell'interfaccia web. I dati sono archiviati nella cartella dati TOS; eseguine il backup con il resto dei dati del NAS."
+
+[es-es]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf es un servidor de audiolibros y podcasts de código abierto para tu NAS TerraMaster: explora, escucha y sincroniza tu progreso de escucha en la interfaz web. Empaquetado desde la imagen Docker oficial de Audiobookshelf (licencia GPL-3.0) con SQLite integrado, un solo contenedor es una instalación completa. No se crea ninguna cuenta previamente y no hay contraseña predeterminada: en el primer uso, inicializa el servidor en la interfaz web y crea allí tu cuenta root (administrador). Hasta que el servidor se inicialice, cualquiera que pueda llegar al puerto podría inicializarlo primero, así que hazlo pronto y mantenlo en una LAN de confianza. Pon los audiolibros en la subcarpeta audiobooks y los podcasts en la subcarpeta podcasts de la carpeta de datos TOS, y añade bibliotecas que apunten a /audiobooks y /podcasts en la interfaz web. Los datos se almacenan en la carpeta de datos TOS; haz copia de seguridad junto con el resto de datos del NAS."
+
+[hu-hu]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Az Audiobookshelf nyílt forráskódú hangoskönyv- és podcast-szerver a TerraMaster NAS-hoz: böngésszen, hallgasson és szinkronizálja a hallgatási folyamatot a webes felületen. A hivatalos Audiobookshelf Docker-képből csomagolva (GPL-3.0 licenc), beágyazott SQLite-tal, így egyetlen konténer teljes telepítést jelent. Nincs előre létrehozott fiók és nincs alapértelmezett jelszó: első használatkor inicializálja a szervert a webes felületen, és ott hozza létre a root (rendszergazdai) fiókját. Amíg a szerver nincs inicializálva, bárki, aki eléri a portot, elsőként inicializálhatja, ezért tegye meg haladéktalanul, és csak megbízható LAN-on tartsa. Tegye a hangoskönyveket a TOS adatmappa audiobooks almappájába, a podcastokat a podcasts almappába, és adjon hozzá az /audiobooks és /podcasts útvonalra mutató könyvtárakat a webes felületen. Az adatok a TOS adatmappában tárolódnak; készítsen róla biztonsági mentést a NAS többi adatával együtt."
+
+[pl-pl]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf to otwartoźródłowy serwer audiobooków i podcastów dla Twojego NAS TerraMaster: przeglądaj, słuchaj i synchronizuj postęp słuchania w interfejsie webowym. Spakowany z oficjalnego obrazu Docker Audiobookshelf (licencja GPL-3.0) z wbudowanym SQLite, więc pojedynczy kontener to kompletna instalacja. Żadne konto nie jest wstępnie utworzone i nie ma domyślnego hasła: przy pierwszym użyciu zainicjuj serwer w interfejsie webowym i utwórz tam konto root (administratora). Dopóki serwer nie zostanie zainicjowany, każdy, kto może dotrzeć do portu, mógłby zainicjować go jako pierwszy, więc zrób to niezwłocznie i trzymaj go w zaufanej sieci LAN. Umieść audiobooki w podfolderze audiobooks, a podcasty w podfolderze podcasts folderu danych TOS i dodaj biblioteki wskazujące na /audiobooks i /podcasts w interfejsie webowym. Dane są przechowywane w folderze danych TOS; twórz jego kopie zapasowe wraz z resztą danych NAS."
+
+[tr-tr]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf, TerraMaster NAS'iniz için açık kaynaklı bir sesli kitap ve podcast sunucusudur: web arayüzünde göz atın, dinleyin ve dinleme ilerlemenizi senkronize edin. Resmi Audiobookshelf Docker görüntüsünden (GPL-3.0 lisansı) gömülü SQLite ile paketlenmiştir; tek bir kapsayıcı eksiksiz bir kurulumdur. Önceden oluşturulmuş hesap yoktur ve varsayılan parola yoktur: ilk kullanımda sunucuyu web arayüzünde başlatın ve root (yönetici) hesabınızı orada oluşturun. Sunucu başlatılana kadar bağlantı noktasına ulaşabilen herkes onu önce başlatabilir; bu yüzden hemen başlatın ve güvenilir bir LAN'da tutun. Sesli kitapları TOS veri klasörünün audiobooks alt klasörüne, podcastleri podcasts alt klasörüne koyun ve web arayüzünde /audiobooks ve /podcasts konumlarını gösteren kitaplıklar ekleyin. Veriler TOS veri klasöründe saklanır; NAS'in geri kalan verileriyle birlikte yedekleyin."
+
+[ru-ru]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf — сервер аудиокниг и подкастов с открытым исходным кодом для вашего NAS TerraMaster: просматривайте, слушайте и синхронизируйте прогресс прослушивания в веб-интерфейсе. Упакован из официального Docker-образа Audiobookshelf (лицензия GPL-3.0) со встроенным SQLite, поэтому один контейнер — это полная установка. Учётная запись заранее не создана, пароля по умолчанию нет: при первом использовании инициализируйте сервер в веб-интерфейсе и создайте там учётную запись root (администратора). Пока сервер не инициализирован, любой, кто может достичь порта, мог бы инициализировать его первым, поэтому сделайте это незамедлительно и держите его в доверенной локальной сети. Поместите аудиокниги в подпапку audiobooks, а подкасты — в подпапку podcasts папки данных TOS и добавьте библиотеки, указывающие на /audiobooks и /podcasts, в веб-интерфейсе. Данные хранятся в папке данных TOS; делайте её резервную копию вместе с остальными данными NAS."
+
+[pt-pt]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "O Audiobookshelf é um servidor de audiolivros e podcasts de código aberto para o seu NAS TerraMaster: navegue, ouça e sincronize o progresso de audição na interface web. Empacotado a partir da imagem Docker oficial do Audiobookshelf (licença GPL-3.0) com SQLite incorporado, um único contentor é uma instalação completa. Nenhuma conta é pré-criada e não há palavra-passe predefinida: na primeira utilização, inicialize o servidor na interface web e crie aí a sua conta root (administrador). Até o servidor ser inicializado, qualquer pessoa que consiga alcançar a porta poderia inicializá-lo primeiro, por isso faça-o prontamente e mantenha-o numa LAN de confiança. Coloque os audiolivros na subpasta audiobooks e os podcasts na subpasta podcasts da pasta de dados TOS e adicione bibliotecas que apontem para /audiobooks e /podcasts na interface web. Os dados são guardados na pasta de dados TOS; faça cópia de segurança juntamente com o resto dos dados do NAS."
+
+[cs-cz]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf je open-source server audioknih a podcastů pro váš NAS TerraMaster: procházejte, poslouchejte a synchronizujte postup poslechu ve webovém rozhraní. Zabaleno z oficiálního Docker obrazu Audiobookshelf (licence GPL-3.0) s vestavěným SQLite, takže jeden kontejner je kompletní instalace. Žádný účet není předem vytvořen a není žádné výchozí heslo: při prvním použití inicializujte server ve webovém rozhraní a vytvořte tam účet root (správce). Dokud server není inicializován, kdokoli, kdo se dostane k portu, by jej mohl inicializovat jako první, takže to udělejte neprodleně a udržujte jej v důvěryhodné síti LAN. Audioknihy vložte do podsložky audiobooks a podcasty do podsložky podcasts datové složky TOS a ve webovém rozhraní přidejte knihovny odkazující na /audiobooks a /podcasts. Data jsou uložena v datové složce TOS; zálohujte ji se zbytkem dat NAS."
+
+[da-dk]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf er en open source lydbog- og podcastserver til din TerraMaster NAS: gennemse, lyt og synkroniser din lyttefremgang i webgrænsefladen. Pakket fra det officielle Audiobookshelf Docker-image (GPL-3.0-licens) med indlejret SQLite, så en enkelt container er en komplet installation. Ingen konto er forudoprettet, og der er ingen standardadgangskode: ved første brug skal du initialisere serveren i webgrænsefladen og oprette din root-konto (administrator) der. Indtil serveren er initialiseret, kan enhver, der kan nå porten, initialisere den først, så gør det straks og hold den på et betroet LAN. Læg lydbøger i undermappen audiobooks og podcasts i undermappen podcasts i TOS-datamappen, og tilføj biblioteker, der peger på /audiobooks og /podcasts, i webgrænsefladen. Data gemmes i TOS-datamappen; sikkerhedskopier den sammen med resten af NAS-dataene."
+
+[nl-nl]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf is een open-source audioboek- en podcastserver voor uw TerraMaster NAS: blader, luister en synchroniseer uw luistervoortgang in de webinterface. Verpakt uit de officiële Audiobookshelf Docker-image (GPL-3.0-licentie) met ingebouwde SQLite, zodat één container een complete installatie is. Er is geen account vooraf aangemaakt en er is geen standaardwachtwoord: initialiseer de server bij het eerste gebruik in de webinterface en maak daar uw root-account (beheerder) aan. Tot de server is geïnitialiseerd, kan iedereen die de poort kan bereiken deze als eerste initialiseren, dus doe dit snel en houd hem op een vertrouwd LAN. Plaats audioboeken in de submap audiobooks en podcasts in de submap podcasts van de TOS-gegevensmap en voeg bibliotheken toe die naar /audiobooks en /podcasts verwijzen in de webinterface. Gegevens worden opgeslagen in de TOS-gegevensmap; maak er een back-up van samen met de rest van de NAS-gegevens."
+
+[nb-no]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf er en åpen kildekode-server for lydbøker og podkaster for din TerraMaster NAS: bla, lytt og synkroniser lyttefremgangen i webgrensesnittet. Pakket fra det offisielle Audiobookshelf Docker-bildet (GPL-3.0-lisens) med innebygd SQLite, slik at én container er en komplett installasjon. Ingen konto er forhåndsopprettet, og det finnes ikke noe standardpassord: ved første bruk initialiserer du serveren i webgrensesnittet og oppretter root-kontoen (administrator) der. Før serveren er initialisert, kan alle som kan nå porten initialisere den først, så gjør det raskt og hold den på et pålitelig LAN. Legg lydbøker i undermappen audiobooks og podkaster i undermappen podcasts i TOS-datamappen, og legg til biblioteker som peker på /audiobooks og /podcasts i webgrensesnittet. Data lagres i TOS-datamappen; sikkerhetskopier den sammen med resten av NAS-dataene."
+
+[sv-se]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf är en ljudboks- och podcastserver med öppen källkod för din TerraMaster NAS: bläddra, lyssna och synkronisera din lyssningsframgång i webbgränssnittet. Paketerad från den officiella Audiobookshelf Docker-avbildningen (GPL-3.0-licens) med inbäddad SQLite, så en enda container är en komplett installation. Inget konto är förskapat och det finns inget standardlösenord: vid första användning initierar du servern i webbgränssnittet och skapar ditt root-konto (administratör) där. Tills servern har initierats kan alla som kan nå porten initiera den först, så gör det skyndsamt och håll den på ett betrott LAN. Lägg ljudböcker i undermappen audiobooks och podcaster i undermappen podcasts i TOS-datamappen och lägg till bibliotek som pekar på /audiobooks och /podcasts i webbgränssnittet. Data lagras i TOS-datamappen; säkerhetskopiera den tillsammans med resten av NAS-data."
+
+[el-gr]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Το Audiobookshelf είναι ένας διακομιστής ακουστικών βιβλίων και podcast ανοιχτού κώδικα για το TerraMaster NAS σας: περιηγηθείτε, ακούστε και συγχρονίστε την πρόοδο ακρόασης στη διεπαφή ιστού. Συσκευασμένο από την επίσημη εικόνα Docker του Audiobookshelf (άδεια GPL-3.0) με ενσωματωμένο SQLite, ένα μόνο κοντέινερ είναι μια πλήρης εγκατάσταση. Δεν έχει δημιουργηθεί κανένας λογαριασμός εκ των προτέρων και δεν υπάρχει προεπιλεγμένος κωδικός πρόσβασης: κατά την πρώτη χρήση, αρχικοποιήστε τον διακομιστή στη διεπαφή ιστού και δημιουργήστε εκεί τον λογαριασμό root (διαχειριστή). Μέχρι να αρχικοποιηθεί ο διακομιστής, οποιοσδήποτε μπορεί να φτάσει στη θύρα θα μπορούσε να τον αρχικοποιήσει πρώτος, οπότε κάντε το άμεσα και κρατήστε τον σε αξιόπιστο LAN. Βάλτε τα ακουστικά βιβλία στον υποφάκελο audiobooks και τα podcast στον υποφάκελο podcasts του φακέλου δεδομένων TOS και προσθέστε βιβλιοθήκες που δείχνουν στα /audiobooks και /podcasts στη διεπαφή ιστού. Τα δεδομένα αποθηκεύονται στον φάκελο δεδομένων TOS· δημιουργήστε αντίγραφο ασφαλείας μαζί με τα υπόλοιπα δεδομένα του NAS."
+
+[ro-ro]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf este un server open-source de cărți audio și podcasturi pentru NAS-ul dvs. TerraMaster: răsfoiți, ascultați și sincronizați progresul de ascultare în interfața web. Împachetat din imaginea Docker oficială Audiobookshelf (licență GPL-3.0) cu SQLite încorporat, un singur container este o instalare completă. Niciun cont nu este precreat și nu există o parolă implicită: la prima utilizare, inițializați serverul în interfața web și creați acolo contul root (administrator). Până când serverul este inițializat, oricine poate ajunge la port l-ar putea inițializa primul, așa că faceți acest lucru prompt și păstrați-l într-un LAN de încredere. Puneți cărțile audio în subfolderul audiobooks și podcasturile în subfolderul podcasts al folderului de date TOS și adăugați biblioteci care indică spre /audiobooks și /podcasts în interfața web. Datele sunt stocate în folderul de date TOS; faceți-i backup împreună cu restul datelor NAS."
+
+[th-th]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf เป็นเซิร์ฟเวอร์หนังสือเสียงและพอดแคสต์โอเพนซอร์สสำหรับ TerraMaster NAS ของคุณ: เรียกดู ฟัง และซิงค์ความคืบหน้าในการฟังในอินเทอร์เฟซเว็บ แพ็กเกจจากอิมเมจ Docker อย่างเป็นทางการของ Audiobookshelf (สัญญาอนุญาต GPL-3.0) พร้อม SQLite ในตัว คอนเทนเนอร์เดียวจึงเป็นการติดตั้งที่สมบูรณ์ ไม่มีการสร้างบัญชีไว้ล่วงหน้าและไม่มีรหัสผ่านเริ่มต้น: ในการใช้งานครั้งแรก ให้เริ่มต้นเซิร์ฟเวอร์ในอินเทอร์เฟซเว็บและสร้างบัญชี root (ผู้ดูแลระบบ) ที่นั่น จนกว่าเซิร์ฟเวอร์จะเริ่มต้น ใครก็ตามที่เข้าถึงพอร์ตได้อาจเริ่มต้นก่อนได้ ดังนั้นโปรดทำทันทีและเก็บไว้ใน LAN ที่เชื่อถือได้ ใส่หนังสือเสียงในโฟลเดอร์ย่อย audiobooks และพอดแคสต์ในโฟลเดอร์ย่อย podcasts ของโฟลเดอร์ข้อมูล TOS และเพิ่มไลบรารีที่ชี้ไปที่ /audiobooks และ /podcasts ในอินเทอร์เฟซเว็บ ข้อมูลถูกเก็บไว้ในโฟลเดอร์ข้อมูล TOS โปรดสำรองข้อมูลพร้อมกับข้อมูล NAS ส่วนที่เหลือ"
+
+[vi-vn]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf là máy chủ sách nói và podcast mã nguồn mở cho NAS TerraMaster của bạn: duyệt, nghe và đồng bộ tiến trình nghe trong giao diện web. Được đóng gói từ hình ảnh Docker chính thức của Audiobookshelf (giấy phép GPL-3.0) với SQLite nhúng, một container duy nhất là bản cài đặt hoàn chỉnh. Không có tài khoản nào được tạo trước và không có mật khẩu mặc định: khi sử dụng lần đầu, hãy khởi tạo máy chủ trong giao diện web và tạo tài khoản root (quản trị viên) tại đó. Cho đến khi máy chủ được khởi tạo, bất kỳ ai có thể truy cập cổng đều có thể khởi tạo trước, vì vậy hãy làm ngay và giữ trong LAN đáng tin cậy. Đặt sách nói vào thư mục con audiobooks và podcast vào thư mục con podcasts của thư mục dữ liệu TOS, và thêm các thư viện trỏ tới /audiobooks và /podcasts trong giao diện web. Dữ liệu được lưu trong thư mục dữ liệu TOS; hãy sao lưu cùng với phần còn lại của dữ liệu NAS."
+
+[id-id]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf adalah server buku audio dan podcast sumber terbuka untuk NAS TerraMaster Anda: jelajahi, dengarkan, dan sinkronkan kemajuan mendengarkan Anda di antarmuka web. Dikemas dari citra Docker resmi Audiobookshelf (lisensi GPL-3.0) dengan SQLite tertanam, satu kontainer adalah instalasi yang lengkap. Tidak ada akun yang dibuat sebelumnya dan tidak ada kata sandi default: pada penggunaan pertama, inisialisasi server di antarmuka web dan buat akun root (administrator) Anda di sana. Hingga server diinisialisasi, siapa pun yang dapat mencapai port dapat menginisialisasinya terlebih dahulu, jadi lakukan segera dan simpan di LAN tepercaya. Letakkan buku audio di subfolder audiobooks dan podcast di subfolder podcasts dari folder data TOS, dan tambahkan pustaka yang menunjuk ke /audiobooks dan /podcasts di antarmuka web. Data disimpan di folder data TOS; cadangkan bersama data NAS lainnya."
+
+[ar-sa]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf هو خادم كتب صوتية وبودكاست مفتوح المصدر لجهاز TerraMaster NAS الخاص بك: تصفح واستمع وزامن تقدم الاستماع في واجهة الويب. تم تجميعه من صورة Docker الرسمية لـ Audiobookshelf (ترخيص GPL-3.0) مع SQLite مدمج، لذا فإن حاوية واحدة هي تثبيت كامل. لا يتم إنشاء أي حساب مسبقًا ولا توجد كلمة مرور افتراضية: عند الاستخدام الأول، قم بتهيئة الخادم في واجهة الويب وأنشئ حساب root (المسؤول) هناك. حتى تتم تهيئة الخادم، يمكن لأي شخص يصل إلى المنفذ تهيئته أولاً، لذا قم بذلك بسرعة واحتفظ به على شبكة LAN موثوقة. ضع الكتب الصوتية في المجلد الفرعي audiobooks والبودكاست في المجلد الفرعي podcasts من مجلد بيانات TOS، وأضف مكتبات تشير إلى /audiobooks و /podcasts في واجهة الويب. يتم تخزين البيانات في مجلد بيانات TOS؛ انسخه احتياطيًا مع بقية بيانات NAS."
+
+[he-il]
+name = "Audiobookshelf"
+auth = "__PUBLISHER__"
+descript = "Audiobookshelf הוא שרת ספרי שמע ופודקאסטים בקוד פתוח עבור ה-NAS של TerraMaster שלך: עיין, האזן וסנכרן את התקדמות ההאזנה בממשק האינטרנט. ארוז מתמונת ה-Docker הרשמית של Audiobookshelf (רישיון GPL-3.0) עם SQLite מוטמע, כך שמכולה אחת היא התקנה מלאה. לא נוצר חשבון מראש ואין סיסמת ברירת מחדל: בשימוש הראשון, אתחל את השרת בממשק האינטרנט וצור שם את חשבון ה-root (מנהל). עד שהשרת יאותחל, כל מי שיכול להגיע לפורט יכול לאתחל אותו ראשון, לכן עשה זאת מיד ושמור אותו ברשת LAN מהימנה. שים ספרי שמע בתת-התיקייה audiobooks ופודקאסטים בתת-התיקייה podcasts של תיקיית הנתונים TOS, והוסף ספריות המצביעות על /audiobooks ו-/podcasts בממשק האינטרנט. הנתונים מאוחסנים בתיקיית הנתונים TOS; גבה אותה עם שאר נתוני ה-NAS."
